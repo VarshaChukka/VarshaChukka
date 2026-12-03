@@ -18,5 +18,5 @@
     "cert_azure": "",
     "cert_cyber": ""
   },
-  "show_profile_views": false
+  "show_profile_views": true
 }
