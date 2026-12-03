@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300.0" height="142" viewBox="0 0 300.0 142" role="img" aria-label="Email"><title>Email</title><style>
+@keyframes bob{50%{transform:translateY(-9px)}}
+@keyframes turn{50%{transform:rotate(24deg) scale(1.1)}}
+@keyframes enter{from{transform:translateX(-14px)}}
+@keyframes grow{from{transform:scale(.86)}}
+@keyframes lift{0%,14%,100%{transform:none}5%{transform:translateY(-5px)}10%{transform:translateY(1px)}}
+@keyframes pop{0%,12%,100%{transform:none}4%{transform:translateY(-5px) scale(1.06)}8%{transform:translateY(1px) scale(.99)}}
+@keyframes burst{0%{opacity:0;transform:scale(.3)}5%{opacity:1}16%,100%{opacity:0;transform:scale(1.35)}}
+@keyframes nudge{0%,14%,100%{transform:none}7%{transform:translateX(7px)}}
+.bob{animation:bob 7s ease-in-out infinite}
+.turn{animation:turn 9s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.enter{animation:enter .9s cubic-bezier(.2,.8,.3,1) both}
+.lift{animation:lift 9s ease-in-out infinite}
+.grow{animation:grow 1s cubic-bezier(.3,1.5,.5,1) both;transform-box:fill-box;transform-origin:center}
+.pop{animation:pop 9s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.burst{animation:burst 7s ease-out infinite both;transform-box:fill-box;transform-origin:center}
+.nudge{animation:nudge 5s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.burst{opacity:0}.ph{opacity:0}.ph0{opacity:1}}
+</style><g transform="translate(-600.0 0)"><defs><linearGradient id="gc2" x2="1" y2="1"><stop stop-color="#F6EDE0"/><stop offset="1" stop-color="#FBF6EF"/></linearGradient></defs><rect x="14" y="-25" width="872" height="160" rx="28" fill="#B7A49D" opacity=".13"/><rect x="14" y="-30" width="872" height="160" rx="28" fill="url(#gc2)" stroke="#E6D6C0"/><rect x="26" y="-18" width="848" height="136" rx="20" fill="none" stroke="#E6D6C0" stroke-opacity=".55"/></g><g class="pop" style="animation-delay:0.9s"><rect x="6" y="8" width="264.0" height="92" rx="24" fill="#FCEFEC" stroke="#E9BFBE" stroke-width="1.5"/><g transform="translate(138.0 40)"><g fill="none" stroke="#9E5A66" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="-17" y="-12" width="34" height="24" rx="5"/><path d="M-15-9L0 3l15-12"/></g></g><g fill="#46394A" transform="translate(113.43 82) scale(0.01900)"><path transform="translate(0)" d="M83 0V-705H545V-622H184V-400H522V-316H184V-84H545V0Z"/><path transform="translate(591)" d="M74 0V-383Q74 -412 72 -442Q69 -473 66 -504H164L171 -421Q191 -459 226 -483Q269 -513 330 -513Q392 -513 432 -484Q464 -460 479 -415Q500 -455 538 -481Q586 -513 649 -513Q733 -513 775 -464Q817 -415 817 -312V0H716V-307Q716 -373 694 -402Q671 -432 621 -432Q563 -432 529 -392Q495 -352 495 -284V0H394V-307Q394 -373 372 -402Q349 -432 299 -432Q241 -432 208 -392Q175 -352 175 -284V0Z"/><path transform="translate(1479)" d="M267 9Q200 9 150 -22Q100 -53 72 -112Q45 -171 45 -252Q45 -334 72 -392Q100 -450 150 -482Q200 -513 267 -513Q333 -513 382 -480Q420 -454 438 -414L446 -504H544Q541 -473 538 -442Q536 -412 536 -383V0H435V-84Q417 -47 381 -24Q331 9 267 9ZM292 -70Q357 -70 396 -116Q436 -162 436 -252Q436 -342 396 -388Q357 -433 292 -433Q226 -433 186 -388Q147 -342 147 -252Q147 -162 186 -116Q225 -70 292 -70Z"/><path transform="translate(2088)" d="M74 0V-504H175V0ZM66 -609V-714H183V-609Z"/><path transform="translate(2337)" d="M74 0V-736H175V0Z"/></g></g></svg>
